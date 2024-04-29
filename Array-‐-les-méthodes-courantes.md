@@ -1,10 +1,4 @@
-# Les 1ère méthodes et propriétés des tableaux les plus utilisés
-
-* push()
-* pop()
-* shift()
-* unshift()
-* propriété .length
+Voici les 1ère méthodes et propriétés des tableaux les plus utilisés
 
 ```javascript
 /* 
@@ -16,7 +10,27 @@
 
 const numbers = [1,2,3];
 console.log(numbers);//Retourne -> [ 1, 2, 3 ]
+```
 
+
+# push()
+```javascript
+/* 
+    Array.prototype.push(element1, element2, ...)
+
+    Cette méthode rajoute les arguments qu'on lui passe à la fin d'un tableau.
+*/
+console.log("---------- Array.prototype.push() ---------")
+const arrayLengthSinceAddingEnd = numbers.push(backupLastNumber);//Ajoute 3 à la fin du tableau et
+// retourne la nouvelle longueur du tableau afin de la stocker si nécessaire
+console.log("New array length : ", arrayLengthSinceAddingEnd);//Retourne -> 3
+console.log(numbers);//Retourne -> [ 1, 2 ,3]
+```
+
+
+
+# pop()
+```javascript
 /* 
     Array.prototype.pop()
 
@@ -29,8 +43,10 @@ console.log("---------- Array.prototype.pop() ---------")
 const backupLastNumber = numbers.pop();//Supprime 3 de "numbers" et le retourne dans "backupLastNumber"
 console.log(backupLastNumber);//Retourne -> 3
 console.log(numbers);//Retourne -> [ 1, 2 ]
+```
 
-
+# shift()
+```javascript
 /* 
     Array.prototype.shift()
 
@@ -43,8 +59,10 @@ console.log("---------- Array.prototype.shift() ---------")
 const backupFirstNumber = numbers.shift()//Supprime 1 du tableau et le retourne afin de le stocker si nécessaire
 console.log(backupFirstNumber);//Retourne -> 1
 console.log(numbers);//Retourne -> [ 2 ]
+```
 
-
+# unshift()
+```javascript
 /* 
     Array.prototype.unshift(element1, element2, ...)
 
@@ -56,20 +74,10 @@ const arrayLengthSinceAddingBeginning = numbers.unshift(backupFirstNumber);//Ajo
 // retourne la nouvelle longueur du tableau afin de la stocker si nécessaire
 console.log("New array length : ", arrayLengthSinceAddingBeginning);//Retourne -> 2
 console.log(numbers);//Retourne -> [ 1, 2 ]
+```
 
-
-/* 
-    Array.prototype.push(element1, element2, ...)
-
-    Cette méthode rajoute les arguments qu'on lui passe à la fin d'un tableau.
-*/
-console.log("---------- Array.prototype.push() ---------")
-const arrayLengthSinceAddingEnd = numbers.push(backupLastNumber);//Ajoute 3 à la fin du tableau et
-// retourne la nouvelle longueur du tableau afin de la stocker si nécessaire
-console.log("New array length : ", arrayLengthSinceAddingEnd);//Retourne -> 3
-console.log(numbers);//Retourne -> [ 1, 2 ,3]
-
-
+# propriété .length
+```javascript
 /* 
     La propriété length.
 
