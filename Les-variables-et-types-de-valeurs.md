@@ -2,11 +2,11 @@
 
 Tout d'abord, il faut savoir qu'en JavaScript il y a plusieurs types de "valeurs" qui peuvent être contenu dans les variables 
 
-Les voici :
+**Les voici :**
 * Les primitives
 * Les objets
 
-# Il y a 7 primitives :
+**Il y a 7 primitives :**
 * string (chaîne de caractère)
 * number (nombre)
 * bigint (pour les très grand nombre)
@@ -48,7 +48,7 @@ const sym2 = Symbol('another description');
 
 ```
 
-# Les types d'objets :
+# Les types d'objets
 
 En JavaScript, il existe plusieurs types d'objets et les plus connues sont les objets "standards".
 Ils sont des collections de paires clé/valeur et peuvent être créés en utilisant des accolades `{}`
