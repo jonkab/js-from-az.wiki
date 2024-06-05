@@ -1,6 +1,4 @@
-# Les variables et types de valeurs
-
-## Les types de valeurs
+# Les types de valeurs
 
 Tout d'abord, il faut savoir qu'en JavaScript il y a plusieurs types de "valeurs" qui peuvent être contenu dans les variables 
 
@@ -8,7 +6,7 @@ Les voici :
 * Les primitives
 * Les objets
 
-## Il y a 7 primitives :
+# Il y a 7 primitives :
 * string (chaîne de caractère)
 * number (nombre)
 * bigint (pour les très grand nombre)
@@ -17,7 +15,7 @@ Les voici :
 * null (nul)
 * symbol (symbole)
 
-### Code exemple :
+## Code exemple :
 ```javascript
 // 1. string (chaîne de caractère)
 const str = "Hello, world!";
@@ -50,12 +48,12 @@ const sym2 = Symbol('another description');
 
 ```
 
-## Les types d'objets :
+# Les types d'objets :
 
 En JavaScript, il existe plusieurs types d'objets et les plus connues sont les objets "standards".
 Ils sont des collections de paires clé/valeur et peuvent être créés en utilisant des accolades `{}`
 
-### Pour le reste, voici la liste :
+## Pour le reste, voici la liste :
 
 * **Objets standards** : Ce sont des objets créés en utilisant des accolades `{}` ou la fonction `Object`.
   ```javascript
@@ -117,7 +115,7 @@ Ils sont des collections de paires clé/valeur et peuvent être créés en utili
 
 Les objets en JavaScript sont très flexibles et peuvent contenir des propriétés et des méthodes, ce qui en fait un outil puissant pour la programmation.
 
-## Les variables
+# Les variables
 
 Il existe 3 mots clés pour créer des variables :
 * let
@@ -155,7 +153,7 @@ Une `const` ne peut pas être appelé avant d'être déclaré comme pour `let`.
 
 **On est obligé d'y assigner une valeur et on ne peut pas la modifier.**
 
-## `const` VS `let``
+## `const` VS `let`
 
 La règle est assez simple, si la variable n'a pas vocation à être modifié on utilise `const`. Sinon, on utilise `let`.
 
