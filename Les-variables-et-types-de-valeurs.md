@@ -15,7 +15,7 @@ Les voici :
 * null (nul)
 * symbol (symbole)
 
-## Code exemple :
+**Code exemple :**
 ```javascript
 // 1. string (chaîne de caractère)
 const str = "Hello, world!";
@@ -53,7 +53,7 @@ const sym2 = Symbol('another description');
 En JavaScript, il existe plusieurs types d'objets et les plus connues sont les objets "standards".
 Ils sont des collections de paires clé/valeur et peuvent être créés en utilisant des accolades `{}`
 
-## Pour le reste, voici la liste :
+**Pour le reste, voici la liste :**
 
 * **Objets standards** : Ce sont des objets créés en utilisant des accolades `{}` ou la fonction `Object`.
   ```javascript
@@ -134,7 +134,7 @@ Une `let` ne peut pas être appelé avant d'être déclaré.
 
 **On peut aussi la créer sans lui assigner de valeur.**
 
-### Code exemple :
+**Code exemple :**
 ```javascript
 let age;// créé sans valeur
 
