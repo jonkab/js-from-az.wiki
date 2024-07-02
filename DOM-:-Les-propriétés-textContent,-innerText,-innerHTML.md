@@ -1,0 +1,98 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9.3 - Les propriétés "textContent, innerText, innerHTML"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <article class="container">
+        <h1>Lorem ipsum dolor sit amet.</h1>
+        <p style="visibility: hidden;">Texte dissimulé.</p>
+    </article>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+```javascript
+/* 
+    Ces trois propriétés pratiques se ressemblent, mais il faut bien comprendre leurs différences.
+*/
+const container = document.querySelector(".container")
+console.log(container)
+
+
+/* 
+    Element : innerHTML = string
+
+    Transforme la chaîne de caractères fournie en éléments HTML si la syntaxe est respectée.
+    Rajoute du texte au contenu d'un élément si la chaîne fournie n'est pas au format HTML.
+    
+    Cette propriété comporte des risques si elle est mal utilisée.
+    Nous en parlerons un peu plus tard.
+*/
+
+    // Rajoute un élément HMTL dans l'élément container.
+    //console.log(container.innerHTML = "<p>J'ai remplacé le contenu titre h1 et le p.</p>")
+
+    // Retourne le contenu interne de container.
+    console.log(container.innerHTML)
+
+/* 
+    Element : textContent
+
+    Retourne ou modifie le texte à l'intérieur d'un élément.
+    Retournera également le contenu en "visibility: hidden;", contrairement à innerText.
+*/
+
+    // Change le texte à l'intérieur de container
+    console.log(container.firstElementChild.textContent = "Texte remplacé")
+
+    // Retourne le texte à l'intérieur de container, caché ou pas.
+    console.log(container.textContent)
+
+
+/* 
+    Element : innerText
+    
+    Retourne ou modifie le texte à l'intérieur d'un élément.
+    Retournera seulement le texte visible, non-dissimulé par visibility: hidden.
+*/
+
+    // Retourne seulement le texte visible
+    console.log(container.innerText)
+
+
+
+/* 
+    De la dangerosité d'innerHTML.
+
+    Il ne faut jamais transformer en HTML des données qu'on reçoit d'une source non-sûre.
+
+    Par prévention, HTML n'exécute pas un "<script></script>"" avec innerHTML.
+
+    Par exemple : body.innerHTML = "<script>alert("script malicieux)</script>" // ne fonctionne pas.
+
+    Mais il existe d'autres façons d'exécuter du JS, comme par exemple avec ... l'élément <img> !
+
+    `<img src='1' onerror='alert("Error loading image")'>`;
+*/
+
+//document.body.innerHTML = `<img src='1' onerror='alert("Error loading image")'>`
+
+/* 
+    textContent vs innerText
+
+    Une petite guerre existe pour savoir s'il faut utiliser textContent ou innerText.
+    Il y a certes, certaines différences entre les deux, mais vous pouvez la plupart du temps les utiliser de manière interchangeable.
+    Je vous conseille d'utiliser textContent qui est en général plus acceptée.
+*/
+
+
+```
