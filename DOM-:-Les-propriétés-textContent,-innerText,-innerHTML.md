@@ -20,10 +20,11 @@
 </html>
 ```
 
+Ces trois propriétés pratiques se ressemblent, mais il faut bien comprendre leurs différences.
+
+# innerHTML
+
 ```javascript
-/* 
-    Ces trois propriétés pratiques se ressemblent, mais il faut bien comprendre leurs différences.
-*/
 const container = document.querySelector(".container")
 console.log(container)
 
@@ -39,36 +40,37 @@ console.log(container)
 */
 
     // Rajoute un élément HMTL dans l'élément container.
-    //console.log(container.innerHTML = "<p>J'ai remplacé le contenu titre h1 et le p.</p>")
+    console.log(container.innerHTML = "<p>J'ai remplacé le contenu titre h1 et le p.</p>")
 
     // Retourne le contenu interne de container.
     console.log(container.innerHTML)
+```
 
-/* 
-    Element : textContent
+# textContent
 
-    Retourne ou modifie le texte à l'intérieur d'un élément.
-    Retournera également le contenu en "visibility: hidden;", contrairement à innerText.
-*/
+Retourne ou modifie le texte à l'intérieur d'un élément.
+
+Retournera également le contenu en `visibility: hidden;`, contrairement à innerText.
+
+```javascript
 
     // Change le texte à l'intérieur de container
     console.log(container.firstElementChild.textContent = "Texte remplacé")
 
     // Retourne le texte à l'intérieur de container, caché ou pas.
     console.log(container.textContent)
+```
 
+# innerText
 
-/* 
-    Element : innerText
-    
-    Retourne ou modifie le texte à l'intérieur d'un élément.
-    Retournera seulement le texte visible, non-dissimulé par visibility: hidden.
-*/
+Retourne ou modifie le texte à l'intérieur d'un élément.
+
+Retournera seulement le texte visible, non-dissimulé par visibility: hidden.
+
+```javascript
 
     // Retourne seulement le texte visible
     console.log(container.innerText)
-
-
 
 /* 
     De la dangerosité d'innerHTML.
@@ -84,15 +86,14 @@ console.log(container)
     `<img src='1' onerror='alert("Error loading image")'>`;
 */
 
-//document.body.innerHTML = `<img src='1' onerror='alert("Error loading image")'>`
-
-/* 
-    textContent vs innerText
-
-    Une petite guerre existe pour savoir s'il faut utiliser textContent ou innerText.
-    Il y a certes, certaines différences entre les deux, mais vous pouvez la plupart du temps les utiliser de manière interchangeable.
-    Je vous conseille d'utiliser textContent qui est en général plus acceptée.
-*/
-
+document.body.innerHTML = `<img src='1' onerror='alert("Error loading image")'>`
 
 ```
+
+# textContent vs innerText
+
+Une petite guerre existe pour savoir s'il faut utiliser textContent ou innerText.
+
+Il y a certes, certaines différences entre les deux, mais vous pouvez la plupart du temps les utiliser de manière interchangeable.
+
+Je vous conseille d'utiliser textContent qui est en général plus acceptée.
